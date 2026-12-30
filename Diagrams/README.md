@@ -1,1 +1,0 @@
-Contains UML diagrams.
